@@ -1,5 +1,8 @@
 ほげほげ１
 
 これはリモートのmasterからの追加行でんねん
+<<<<<<< HEAD
 
 これはローカルのfeatureにて追加した行です～コンフリクト解消版
+=======
+>>>>>>> 9d878f1 (Add line from remote master to test1.txt)
